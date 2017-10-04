@@ -19,4 +19,13 @@ Go to:
 
 https://github.com/Franias/ProjetoS2B/ releases and download the latest release.
 
-Run
+unZip the package.
+
+Open Xampp
+Go to:
+> Star MySQL
+
+Open NetBeans and open the file unziped
+Run:
+Execute Project
+
