@@ -25,7 +25,18 @@ Open Xampp
 Go to:
 > Star MySQL
 
+Open MySQL
+Go to:
+Setup New Connection
+
 Open NetBeans and open the file unziped
+Go to: 
+>Paginas Web >sql
+copy the sqlDocumentosOficiais.sql
+and put int the New Connection of MySQL
+
 Run:
 Execute Project
 
+For the next run of one new realease,
+put "drop database gabinete;" in the first line of the sqlDocumentosOficiais.sql
