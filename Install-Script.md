@@ -43,6 +43,7 @@ and put int the New Connection of MySQL
 
 Run:
 Execute Project
+Add a netbeans extension that will be requested in Chrome
 
 For the next run of one new realease,
 put "drop database gabinete;" in the first line of the sqlDocumentosOficiais.sql
