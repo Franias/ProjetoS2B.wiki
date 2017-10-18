@@ -32,13 +32,10 @@ open the linux terminal and type:
 Follow the steps:
 
 1. sudo apt-get mysql-server ----> Press ENTER.
-
 2. a message appears
 type "S" ----> Press ENTER.
-
 3. will open a screen
 enter the user password = root Press TAB until OK is selected and press ENTER.
-
 4. repeat the password press the TAB key until the OK option is selected and Press ENTER
 
 
