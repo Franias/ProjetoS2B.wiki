@@ -8,12 +8,14 @@ Get the last release
 Run project.
 
 Install Netbeans:
+
 First download Netbeans through the site: https://netbeans.org/downloads/
 click the download button in the all column.
 
 open the linux terminal and type:
 
 Follow the steps:
+
 1. cd donwloads/Netbeans ----> Press ENTER.
 2. ls ----> Press ENTER.
 3. sudo add-apt-repository ppa:webupd8team/java -y ----> Press ENTER.
@@ -24,9 +26,11 @@ Follow the steps:
 
 
 Install Mysql:
+
 open the linux terminal and type:
 
 Follow the steps:
+
 1. sudo apt-get mysql-server ----> Press ENTER.
 2.a message appears
 type "S" ----> Press ENTER.
@@ -36,6 +40,7 @@ enter the user password = root Press TAB until OK is selected and press ENTER.
 
 
 Install Mysql Workbench:
+
 open the linux terminal and type:
 
 Follow the steps:
@@ -43,13 +48,15 @@ Follow the steps:
 2. a message appears
 type "S" ----> Press ENTER.
 
-Install XAMMP
+Install XAMMP:
+
 First download XAMMP through the site: 
 https://www.apachefriends.org/pt_br/download.html
 
 open the linux terminal and type:
 
 Follow the steps:
+
 1. sudo chmod +x xampp-linux-1.8.3-5 installer.run ----> Press ENTER.
 2. sudo ./xammp-linux-x64-1.8.3-5-installer.run
 3. obs: When you run this file you will be prompted for some information, 
