@@ -36,6 +36,7 @@ Follow the steps:
 type "S" ----> Press ENTER.
 3. will open a screen
 enter the user password = root Press TAB until OK is selected and press ENTER.
+
 4.repeat the password press the TAB key until the OK option is selected and Press ENTER
 
 
