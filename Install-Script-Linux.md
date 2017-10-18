@@ -32,6 +32,7 @@ open the linux terminal and type:
 Follow the steps:
 
 1. sudo apt-get mysql-server ----> Press ENTER.
+
 2.a message appears
 type "S" ----> Press ENTER.
 3. will open a screen
