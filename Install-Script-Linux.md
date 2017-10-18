@@ -1,6 +1,9 @@
 Install NetBeans
+
 Install Mysql
+
 Install Mysql Worbench
+
 Install XAMMP
 
 Get the last release 
