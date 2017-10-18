@@ -35,6 +35,7 @@ Follow the steps:
 
 2.a message appears
 type "S" ----> Press ENTER.
+
 3. will open a screen
 enter the user password = root Press TAB until OK is selected and press ENTER.
 
